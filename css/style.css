@@ -1,0 +1,20 @@
+*{margin:0; 
+padding:0;
+box-sizing:border-box;}
+:root {
+        --color-beige:#EBEBD8;
+        --color-sage-green:#637545;
+        --color-dark-green:#455230;
+        --color-forest-green:#9BA685;
+      }
+      body{
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        background-color: var(--color-sage-green);
+      }
+      ol{list-style-type: lower-latin;}
+      ol li ::first-letter{
+        text-transform: uppercase;
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: var(--color-dark-green);
+      }
